@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ApplyAcross — a CV that fits the country you are applying to</title>
+<meta name="description" content="ApplyAcross helps job seekers prepare a CV and cover letter that fit the customs of the country they are applying to. Free country fit check; Application Pack USD 19; Job Search Pass USD 29.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4c5c'/%3E%3Cpath d='M18 44 32 18l14 26' fill='none' stroke='%23f2a541' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M24 36h16' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{--teal:#0f4c5c;--teal2:#16697a;--amber:#f2a541;--ink:#1d2b30;--mute:#52656b;--bg:#f6f8f8;--line:#dfe6e8}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",Tahoma,system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+  a{color:var(--teal2)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  .bar{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px;flex-wrap:wrap}
+  .logo{font-weight:800;font-size:24px;color:var(--teal);letter-spacing:-.5px}
+  .logo span{color:#b86f00}
+  .soon{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#7a5200;background:#fbefd6;border-radius:20px;padding:5px 14px}
+  .cta{background:var(--teal2);color:#fff;font-weight:700;text-decoration:none;border-radius:20px;padding:7px 16px;font-size:14px}
+  nav.menu a.cta{color:#fff}
+  .hero .hero-cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+  .hero .btn-primary{background:var(--amber);color:var(--ink);font-weight:700;text-decoration:none;border-radius:24px;padding:12px 22px;font-size:16px;display:inline-block}
+  .hero .btn-ghost{border:1.5px solid rgba(255,255,255,.65);color:#fff;font-weight:600;text-decoration:none;border-radius:24px;padding:12px 22px;font-size:16px;display:inline-block}
+  .trust{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
+  .tbadge{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:22px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--teal);background:#fff}
+  .tmethods{color:var(--mute);font-size:14px}
+  .faq details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;background:#fff}
+  .faq summary{cursor:pointer;list-style:none;padding:16px 18px;font-weight:700;color:var(--teal);font-size:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";float:right;color:var(--mute)}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq .ans{padding:0 18px 16px;color:var(--mute);font-size:15px;margin:0}
+  .hero{background:linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;padding:72px 0 80px}
+  .hero h1{font-size:44px;line-height:1.14;margin:0 0 16px;max-width:760px;text-wrap:balance}
+  .hero p{font-size:19px;margin:0;max-width:640px;color:#e3eef0}
+  section{padding:60px 0}
+  h2{font-size:27px;margin:0 0 8px;color:var(--teal)}
+  .lead{color:var(--mute);margin:0 0 28px;max-width:680px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+  .chips li{border:1px solid var(--line);border-radius:22px;padding:8px 16px;font-size:15px;background:#fff}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .step{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff}
+  .num{width:34px;height:34px;border-radius:50%;background:var(--amber);color:var(--ink);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+  .step h3{margin:0 0 6px;font-size:18px;color:var(--teal)}
+  .step p{margin:0;color:var(--mute);font-size:15px}
+  .alt{background:var(--bg)}
+  .promises{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 32px;list-style:none;padding:0;margin:0}
+  .promises li{padding-left:30px;position:relative}
+  .promises li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:3px solid var(--teal2);border-bottom:3px solid var(--teal2);transform:rotate(-45deg)}
+  .promises b{display:block;color:var(--teal)}
+  .promises span{color:var(--mute);font-size:15px}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  dl{margin:0}
+  dt{font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:var(--mute);margin-top:14px}
+  dt:first-child{margin-top:0}
+  dd{margin:2px 0 0;font-size:17px}
+  .small{font-size:14px;color:var(--mute);max-width:760px}
+  footer{background:var(--teal);color:#cfe1e5;font-size:14px;padding:26px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:#fff}
+  @media(max-width:780px){.steps,.promises,.contact{grid-template-columns:1fr}.hero h1{font-size:32px}.hero{padding:52px 0 60px}}
+.parent{display:flex;align-items:center;gap:8px}.pmark{display:inline-flex;width:18px;height:18px;flex:none}
+
+  .wrap.bar{padding:16px 24px}
+  nav.menu{display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-size:15px}
+  nav.menu a{text-decoration:none;color:var(--teal);font-weight:600}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .price{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff;display:flex;flex-direction:column}
+  .price h3{margin:0 0 4px;color:var(--teal);font-size:19px}
+  .amt{font-size:30px;font-weight:800;color:var(--ink);margin:6px 0 2px}
+  .per{font-size:14px;color:var(--mute);margin-bottom:12px}
+  .price ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+  .price li{margin:4px 0}
+  .price .pcta{margin-top:auto;display:block;text-align:center;background:var(--teal2);color:#fff;font-weight:700;text-decoration:none;border-radius:24px;padding:11px 16px;font-size:15px}
+  .price .pcta.free{background:var(--amber);color:var(--ink)}
+  .legal{max-width:780px}
+  .legal h1{font-size:34px;color:var(--teal);margin:0 0 6px}
+  .legal h2{font-size:20px;margin:28px 0 6px}
+  .legal p,.legal li{font-size:16px}
+  .updated{color:var(--mute);font-size:14px;margin:0 0 20px}
+  footer nav a{margin-left:16px}
+  @media(max-width:780px){.prices{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a href="index.html" class="logo" style="text-decoration:none">Apply<span>Across</span></a>
+    <nav class="menu"><a href="index.html#pricing">Prices</a><a href="terms.html">Terms</a><a href="refund.html">Refund policy</a><a href="privacy.html">Privacy</a><a href="index.html#contact">Contact</a><a class="cta" href="https://app.applyacross.com">Start free</a></nav>
+  </div>
+</header>
+<div class="hero">
+  <div class="wrap">
+    <h1>Applying abroad? Send a CV that fits the country.</h1>
+    <p>Every country has its own customs for a CV or resume: how long it is, what goes first, and which personal details belong on it. ApplyAcross helps you prepare a CV and cover letter that follow the customs of the country you are applying to.</p>
+    <p class="hero-cta"><a class="btn-primary" href="https://app.applyacross.com">Start free</a><a class="btn-ghost" href="sample-cv.html">See an example CV</a></p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lead">Three steps, in English. Start with a free check of the CV you have now.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Tell us your real history</h3><p>Choose the country and the job, then upload your current CV or answer a few guided questions.</p></div>
+      <div class="step"><div class="num">2</div><h3>We shape it for the country</h3><p>Your experience is arranged in the order, length, and tone that employers in that country expect.</p></div>
+      <div class="step"><div class="num">3</div><h3>You check and download</h3><p>You read every line, confirm it is true, and download a clean file ready to send.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Prices</h2>
+    <p class="lead">Prices in US dollars. You pay once; nothing renews by itself. The price you see includes any sales tax or VAT. At checkout you may be offered the same price in your own currency. 14-day money-back guarantee on both paid products.</p>
+    <div class="prices">
+      <div class="price"><h3>Country fit check</h3><div class="amt">Free</div><div class="per">no payment needed</div>
+        <ul><li>Paste your current CV and pick a country</li><li>A short report on what to change for that country</li></ul><a class="pcta free" href="https://app.applyacross.com">Start free</a></div>
+      <div class="price"><h3>Application Pack</h3><div class="amt">USD 19</div><div class="per">paid once</div>
+        <ul><li>One CV or resume and one cover letter for one job in one country</li><li>Shaped to that country's customs</li><li>7 days of edits</li><li>Word and PDF downloads</li></ul><a class="pcta" href="https://app.applyacross.com/?buy=pack">Buy &mdash; $19</a></div>
+      <div class="price"><h3>Job Search Pass</h3><div class="amt">USD 29</div><div class="per">30 days, paid once, no renewal</div>
+        <ul><li>Tailored CVs and cover letters for as many jobs as you need, within fair use (up to 10 sets a day and 100 in the 30 days)</li><li>Interview practice</li><li>Text for your LinkedIn profile that you copy in yourself</li><li>Word and PDF downloads</li></ul><a class="pcta" href="https://app.applyacross.com/?buy=pass">Buy &mdash; $29</a></div>
+    </div>
+    <p class="small" style="margin-top:14px">You can buy straight away &mdash; no account needed first. We create your account from the email you pay with and send you a link to your pack.</p>
+    <div class="trust">
+      <span class="tbadge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0f4c5c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Secure checkout by Stripe</span>
+      <span class="tbadge">14-day money-back guarantee</span>
+      <span class="tmethods">Visa &middot; Mastercard &middot; American Express &middot; Apple Pay &middot; Google Pay</span>
+    </div>
+    <p class="small" style="margin-top:18px">Payments are handled by Link, a Stripe service, which sells our products to you as the merchant of record. See the <a href="terms.html">Terms</a> and <a href="refund.html">Refund policy</a>.</p>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap">
+    <h2>The first eight countries</h2>
+    <p class="lead">ApplyAcross covers these countries first. More will follow.</p>
+    <ul class="chips">
+      <li>United Arab Emirates</li>
+      <li>Saudi Arabia</li>
+      <li>Germany</li>
+      <li>Canada</li>
+      <li>United Kingdom</li>
+      <li>United States</li>
+      <li>Australia</li>
+      <li>New Zealand</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What we promise</h2>
+    <p class="lead">These rules are built into the product.</p>
+    <ul class="promises">
+      <li><b>We never invent your experience.</b><span>Every line in your CV comes from what you tell us.</span></li>
+      <li><b>No false promises.</b><span>We help you apply well. We cannot promise a job, an interview, or a visa.</span></li>
+      <li><b>Your data stays yours.</b><span>Never sold, and never shared with employers or recruiters.</span></li>
+      <li><b>Honest about AI.</b><span>Documents are produced with AI and checked by automated rules. You make the final check.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt faq" id="faq">
+  <div class="wrap">
+    <h2>Questions people ask</h2>
+    <details><summary>Is my data safe?</summary><p class="ans">Yes. We never sell your data and never share it with employers or recruiters. We delete your documents and the details you gave 30 days after your pack or pass ends, and you can delete them sooner from your account.</p></details>
+    <details><summary>Is this made by AI?</summary><p class="ans">Yes, and we are open about it. AI writes your documents and automated rules check them. The one rule we never break: every line comes from what you told us. You read and confirm the final document.</p></details>
+    <details><summary>Do you guarantee a job or an interview?</summary><p class="ans">No, and we never will. We help you apply well, following the customs of the country you are applying to. We cannot promise a job, an interview, or a visa.</p></details>
+    <details><summary>How do refunds work?</summary><p class="ans">There is a 14-day money-back guarantee on both paid products. See our <a href="refund.html">Refund policy</a> for the details.</p></details>
+    <details><summary>How do I pay, and is it secure?</summary><p class="ans">You pay once through Link, a Stripe service, which handles the payment securely as the seller of record. The price you see includes any sales tax or VAT, and you may be offered the same price in your own currency. Nothing renews by itself.</p></details>
+    <details><summary>Which countries can I apply to?</summary><p class="ans">Right now: the United Arab Emirates, Saudi Arabia, Germany, Canada, the United Kingdom, the United States, Australia and New Zealand. More countries and languages will follow.</p></details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Contact</h2>
+      <p class="lead">For questions, write to us. We answer within 24 hours on working days.</p>
+    </div>
+    <dl>
+      <dt>Email</dt>
+      <dd><a href="mailto:contact@applyacross.com">contact@applyacross.com</a></dd>
+      <dt>Company</dt>
+      <dd class="parent"><span class="pmark"><svg width="18" height="18" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="14 14 272 272"><path d="M150.0 38.0L247.0 94.0L150 150Z" fill="#19c3c9"/><path d="M247.0 94.0L247.0 206.0L150 150Z" fill="#2f7dff"/><path d="M247.0 206.0L150.0 262.0L150 150Z" fill="#8a5bff"/><path d="M150.0 262.0L53.0 206.0L150 150Z" fill="#ff5fa8"/><path d="M53.0 206.0L53.0 94.0L150 150Z" fill="#ff9340"/><path d="M53.0 94.0L150.0 38.0L150 150Z" fill="#ffd84d"/><path d="M150.0 38.0L150 150M247.0 94.0L150 150M247.0 206.0L150 150M150.0 262.0L150 150M53.0 206.0L150 150M53.0 94.0L150 150M150.0 38.0L247.0 94.0L247.0 206.0L150.0 262.0L53.0 206.0L53.0 94.0Z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><circle cx="150.0" cy="38.0" r="17" fill="#fff"/><circle cx="247.0" cy="94.0" r="17" fill="#fff"/><circle cx="247.0" cy="206.0" r="17" fill="#fff"/><circle cx="150.0" cy="262.0" r="17" fill="#fff"/><circle cx="53.0" cy="206.0" r="17" fill="#fff"/><circle cx="53.0" cy="94.0" r="17" fill="#fff"/><circle cx="150" cy="150" r="17" fill="#fff"/></svg></span>A product of <a href="https://opals-group.com">Opals Group Holdings LLC</a></dd>
+      <dt>Registered in</dt>
+      <dd>Wyoming, United States</dd>
+    </dl>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Opals Group Holdings LLC, Wyoming, United States. All rights reserved.</div>
+    <nav><a href="terms.html">Terms</a><a href="refund.html">Refund policy</a><a href="privacy.html">Privacy</a><a href="mailto:contact@applyacross.com">contact@applyacross.com</a></nav>
+  </div>
+</footer>
+</body>
+</html>
